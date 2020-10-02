@@ -1,3 +1,3 @@
 Welcome to the attack_range wiki!
 
-Tutorial
+[Tutorial](https://github.com/kseidenschnur/attack_range/wiki/tutorial)
